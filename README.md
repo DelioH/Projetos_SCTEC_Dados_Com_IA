@@ -14,11 +14,37 @@ Um complexo industrial e tecnológico equipado com sensores ambientais IoT neces
 **HumidityRatio:** Taxa derivada de umidade específica e temperatura.
 **Occupancy (Variável Alvo):** Indicador binário de presença (0 = Desocupado, 1 = Ocupado).
 
+## Base de dados
+Foi utilizado o Occupancy Detection Dataset, disponível na UCI Machine Learning Repository e Kaggle.
+
+## Tecnologis e bibliotecas utilizadas
+Visual Studio
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-Learn
+
 ## Pipeline utilizado
 ### Fase 1: Análise Exploratóorio (EDA)
+Foram realizadas:
+- Análise da estrutura do dataset
+- Estatísticas descritivas
+- Distribuição das variáveis
+- Distribuição das classes da variável alvo
+- Mapa de calor de correlação
+
 ### Fase 2: Limpeza e Tratamento de Dados
+Foram executas as seguintes etapas:
+- Verificação e remoção de registros duplicados
+- Verificação de valores nulos (não encontrado)
+
 ### Fase 3: Divisão do Dataset (Train/Test Split) e aplicação do algoritmo KNN
+Feature Engineering - Foi criada uma nova variável derivada a partir das característias ambientais do ambiente.
+O Dataset foi dividido em 70% (Treino) e 30% (Teste).
+
 ### Fase 4: Avaliação da Acurácia e veredito final.
+O desempenho foi avaliado utilizando a métrica de acurácia nos dados.
 
 ### Algoritmo utilizado
 Foi utilizado para a modelagem, o algoritmo KNN
@@ -26,6 +52,10 @@ A variável alvo é de classificação, e será 1 ou 0 a depender:
 1 - se o ambiente estiver ocupado / ativo
 0 - se o ambiente estiver desocupado / inativo
 
+
+### Melhorias futuras
+- Aplicação de validação cruzada
+- Comparação com outros modelos
 
 
 
